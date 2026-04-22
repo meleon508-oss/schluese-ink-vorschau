@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="de" data-variant="a">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Termin anfragen · Schlüse-Ink</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,400&family=JetBrains+Mono:wght@300;400;500&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/base.css"><link rel="stylesheet" href="assets/pages.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="left"><a class="navlink" href="studio.html">Studio</a><a class="navlink" href="artist.html">Artist</a><a class="navlink" href="galerie.html">Galerie</a><a class="navlink" href="stile.html">Stile</a><a class="navlink" href="preise.html">Preise</a></div>
+  <a href="index.html" class="brand"><span class="g">S</span>chlüse<span class="dot">.</span><span class="ink">ink</span></a>
+  <div class="right"><a class="navlink" href="faq.html">FAQ</a><a class="navlink" href="kontakt.html">Kontakt</a><a class="navlink" href="termin.html" style="opacity:1"><span class="status"><span class="pulse"></span>Termin anfragen</span></a></div>
+</nav>
+
+<header class="page-head">
+  <div>
+    <div class="crumb"><a href="index.html">Index</a><span class="sep">/</span>№ 07 · Termin</div>
+    <p class="lede" style="margin-top:20px;">Alle Anfragen laufen über dieses Formular. Keine DMs, keine verlorenen Nachrichten. Antwort binnen 48 Stunden.</p>
+  </div>
+  <h1>Termin<br><em>anfragen.</em></h1>
+</header>
+
+<section>
+  <div class="booking-shell">
+    <aside class="booking-pitch">
+      <h3>Drei Schritte, keine <em>Kostenfalle.</em></h3>
+      <p>Jede Anfrage wird persönlich gelesen und beantwortet — auch wenn ich absagen muss. Das Erstgespräch ist gratis, Anzahlung erst bei Terminzusage.</p>
+      <div class="booking-steps">
+        <div class="bstep"><span class="n">01</span><span class="t">Anfrage senden<em>Heute</em></span></div>
+        <div class="bstep"><span class="n">02</span><span class="t">Rückmeldung von mir<em>Binnen 48 Std.</em></span></div>
+        <div class="bstep"><span class="n">03</span><span class="t">Beratung &amp; Entwurf<em>Im Studio oder per Video</em></span></div>
+        <div class="bstep"><span class="n">04</span><span class="t">Termin &amp; Nadel<em>Nach Anzahlung von 50 €</em></span></div>
+      </div>
+    </aside>
+
+    <div class="form" id="bookingForm">
+      <div class="form-stepper">
+        <span class="step on" data-step="1">01 Motiv</span><span class="sp"></span>
+        <span class="step" data-step="2">02 Du</span><span class="sp"></span>
+        <span class="step" data-step="3">03 Absenden</span>
+      </div>
+
+      <div class="step-panel active" data-panel="1">
+        <div class="field"><label>01 · Was soll es werden?</label>
+          <textarea placeholder="Beschreib die Idee in deinen Worten — Motiv, Stimmung, Bezug. Referenzen kannst du später per Mail schicken."></textarea>
+        </div>
+        <div class="field"><label>02 · Stil (Mehrfachauswahl)</label>
+          <div class="chips-grp" id="styleChips">
+            <span class="pchip" data-v="blackgrey">Black &amp; Grey</span>
+            <span class="pchip" data-v="realismus">Realismus</span>
+            <span class="pchip" data-v="cover">Cover-Up</span>
+            <span class="pchip" data-v="illustrativ">Illustrativ</span>
+            <span class="pchip" data-v="freehand">Freehand</span>
+            <span class="pchip" data-v="unsure">noch unsicher</span>
+          </div>
+        </div>
+        <div class="field"><label>03 · Platzierung am Körper</label>
+          <input type="text" placeholder="z.B. Unterarm links · innen" />
+        </div>
+        <div class="field"><label>04 · Ungefähre Größe</label>
+          <div class="size-row">
+            <div class="size" data-s="xs"><span class="lbl">XS</span><span class="val">bis 5 cm</span></div>
+            <div class="size" data-s="s"><span class="lbl">S</span><span class="val">5 – 10 cm</span></div>
+            <div class="size" data-s="m"><span class="lbl">M</span><span class="val">10 – 20 cm</span></div>
+            <div class="size" data-s="l"><span class="lbl">L</span><span class="val">über 20 cm</span></div>
+          </div>
+        </div>
+        <div class="form-nav"><span></span><button class="btn" data-next="2">Weiter <span class="arr">→</span></button></div>
+      </div>
+
+      <div class="step-panel" data-panel="2">
+        <div class="field"><label>05 · Wie heißt du?</label><input type="text" placeholder="Vor- und Nachname" /></div>
+        <div class="field"><label>06 · E-Mail</label><input type="email" placeholder="du@beispiel.de" /></div>
+        <div class="field"><label>07 · Telefon (optional)</label><input type="tel" placeholder="Für kurze Rückfragen" /></div>
+        <div class="field"><label>08 · Zeitraum</label><input type="text" placeholder="z.B. ab August, flexibel" /></div>
+        <div class="form-nav"><a class="back-link" data-next="1">← Zurück</a><button class="btn" data-next="3">Weiter <span class="arr">→</span></button></div>
+      </div>
+
+      <div class="step-panel" data-panel="3">
+        <div class="field"><label>09 · Über 18?</label>
+          <div class="chips-grp" id="ageChips"><span class="pchip" data-v="yes">Ja</span><span class="pchip" data-v="no">Nein</span></div>
+        </div>
+        <div class="field"><label>10 · Gesundheitliche Hinweise?</label>
+          <div class="chips-grp" id="medChips"><span class="pchip" data-v="no">Keins davon</span><span class="pchip" data-v="yes">Ja — Details unten</span></div>
+          <span style="font-family:var(--mono); font-size:10px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint); margin-top:4px;">z.B. Schwangerschaft, Stillzeit, Blutverdünner, Hauterkrankungen</span>
+        </div>
+        <div class="field"><label>11 · Noch etwas, das ich wissen sollte?</label>
+          <textarea placeholder="Allergien, frühere Tattoos, besondere Wünsche — optional."></textarea>
+        </div>
+        <div class="form-nav"><a class="back-link" data-next="2">← Zurück</a><button class="btn filled" id="submitBtn">Anfrage senden <span class="arr">→</span></button></div>
+      </div>
+
+      <div class="step-panel" data-panel="done">
+        <div class="booking-done">
+          <h3>Angekommen<em>.</em></h3>
+          <p>Deine Anfrage liegt bei mir. Du hörst binnen 48 Std. von mir — auch wenn ich absagen muss. Danke für die Zeit.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="contact">
+  <h2 class="contact-title">Lieber<br><em>reden?</em></h2>
+  <div class="contact-col"><h4>Besuch</h4><p>Schorfheidestraße 36</p><p>16348 Wandlitz</p></div>
+  <div class="contact-col"><h4>Hören</h4><p><a href="tel:+4917237499 80">0172 374 99 80</a></p><p><a href="https://instagram.com/heikozierath">@heikozierath</a></p></div>
+  <div class="contact-col"><h4>Öffnung</h4><p>Di – Fr · 10 – 19</p><p>Sa · nach Absprache</p></div>
+</div>
+<div class="bottom"><span>© 2016–2026 Schlüse-Ink · Heiko Zierath</span><div class="set"><a href="#">Impressum</a><a href="#">Datenschutz</a><a href="#">Hygiene</a></div></div>
+
+<script src="assets/app.js"></script>
+<script>
+  function bindChips(id, multi){
+    const r=document.getElementById(id); if(!r) return;
+    r.querySelectorAll('.pchip').forEach(c=>c.addEventListener('click',()=>{
+      if(!multi) r.querySelectorAll('.pchip').forEach(x=>x.classList.remove('on'));
+      c.classList.toggle('on');
+    }));
+  }
+  bindChips('styleChips',true); bindChips('ageChips',false); bindChips('medChips',false);
+  document.querySelectorAll('.size').forEach(s=>s.addEventListener('click',()=>{
+    document.querySelectorAll('.size').forEach(x=>x.classList.remove('on')); s.classList.add('on');
+  }));
+  function showStep(n){
+    document.querySelectorAll('.step-panel').forEach(p=>p.classList.remove('active'));
+    document.querySelector(`.step-panel[data-panel="${n}"]`).classList.add('active');
+    document.querySelectorAll('.form-stepper .step').forEach(s=>{
+      const i=parseInt(s.dataset.step,10); s.classList.remove('on','done');
+      if(n==='done'||i<n) s.classList.add('done'); if(i===n) s.classList.add('on');
+    });
+  }
+  document.querySelectorAll('[data-next]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault(); showStep(b.dataset.next);}));
+  document.getElementById('submitBtn').addEventListener('click',()=>showStep('done'));
+</script>
+</body>
+</html>
